@@ -6,6 +6,18 @@ from inference import generate_faces, format_condition_vector, validate_conditio
 st.set_page_config(page_title="조건 선택형 얼굴 생성", layout="wide")
 RESULT_IMAGE_WIDTH = 320
 
+st.markdown(
+    """
+    <style>
+    section[data-testid="stSidebar"] div.stButton > button p {
+        font-family: inherit;
+        font-size: 1rem;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 st.title("조건 선택형 얼굴 이미지 생성")
 st.caption("epoch_0073.pt 기반 Generator 추론 데모")
 
