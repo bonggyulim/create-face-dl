@@ -7,10 +7,12 @@ CelebA 얼굴 이미지 데이터셋을 활용해 조건부 얼굴 이미지를 
 
 ---
 
-## 포트폴리오 URL
+## 프로토타이핑 URL
+- URL
+https://create-face-dl.streamlit.app/
 
-- Streamlit 배포 URL  
-  https://create-face-dl.streamlit.app/
+- 보고서
+https://drive.google.com/file/d/1a5E2mmFMyCso1HHBUWN_85S233nUSWLG/view?usp=sharing
 
 ---
 
